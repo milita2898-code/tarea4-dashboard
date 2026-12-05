@@ -2,7 +2,7 @@
 
 Dashboard interactivo en **Streamlit** que comunica los resultados del análisis exploratorio de datos (EDA) del dataset *Breast Cancer Wisconsin (Diagnostic)*.
 
-🔗 **Dashboard publicado:** [PEGAR AQUÍ LA URL DE STREAMLIT](https://share.streamlit.io)
+🔗 **Dashboard publicado:** [https://tarea4-camila-cardozo.streamlit.app](https://tarea4-camila-cardozo.streamlit.app)
 
 ---
 
@@ -50,8 +50,8 @@ Se eligió este dataset porque es una base real y ampliamente documentada, combi
 1. Instalar Python 3.10 o superior.
 2. Clonar el repositorio:
    ```bash
-   git clone https://github.com/USUARIO/NOMBRE-DEL-REPOSITORIO.git
-   cd NOMBRE-DEL-REPOSITORIO
+   git clone https://github.com/milita2898-code/tarea4-dashboard.git
+   cd tarea4-dashboard
    ```
 3. (Opcional) Crear y activar un entorno virtual:
    ```bash
